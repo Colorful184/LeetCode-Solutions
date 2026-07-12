@@ -27,19 +27,13 @@ import java.util.Scanner;
 
         1 <= n <= 45
  */
-
-import java.util.Scanner;
-
-public class climbStairs {
-    // 主方法：负责输入和输出
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();          // 在这里只输入一次
+        int n = sc.nextInt();
         System.out.println(climbStairs(n));
         sc.close();
     }
 
-    // 核心方法：只负责计算，内部绝对不读取键盘输入！
     public static int climbStairs(int n) {
         if (n <= 2) {
             return n;
